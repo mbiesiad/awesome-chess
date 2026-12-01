@@ -135,6 +135,7 @@ Chess online for instance.
 * [Noctie.ai](https://noctie.ai) – Practice chess against a humanlike chess bot and get feedback on your play.
 * [OpeningTrainer](https://openingtrainer.com) – Train openings by playing simulated games against the Lichess database.
 * [EndgameTrainer](https://endgametrainer.com) – 6000+ high-quality theoretical endgame positions.
+* [Chessdock](https://chessdock.com/?utm_source=github-awesome-chess&utm_medium=directory) - Reviews your Chess.com and Lichess games automatically and turns your mistakes into puzzles. Free single-game review, paid app.
 
 ## National chess federations
 
