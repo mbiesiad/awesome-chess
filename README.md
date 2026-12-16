@@ -135,6 +135,8 @@ Chess online for instance.
 * [Noctie.ai](https://noctie.ai) – Practice chess against a humanlike chess bot and get feedback on your play.
 * [OpeningTrainer](https://openingtrainer.com) – Train openings by playing simulated games against the Lichess database.
 * [EndgameTrainer](https://endgametrainer.com) – 6000+ high-quality theoretical endgame positions.
+* [LineCheck](https://linecheckreview.com) - Free interactive chess blunder trainer, Stockfish WASM game review, and tablebase endgame drills.
+
 
 ## National chess federations
 
