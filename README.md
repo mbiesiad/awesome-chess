@@ -109,6 +109,7 @@ Repos
 * [WintrChess](https://github.com/WintrCat/wintrchess) - A website that analyses Chess games with move classifications.
 * [Chess Encryption](https://github.com/WintrCat/chessencryption) - Project about encrypting files into large sets of Chess games stored in PGN format.
 * [ChessLab](https://tomscii.sig7.se/chesslab) - A desktop program for chess players and chess enthusiasts with 2D and 3D board views, PGN support, UCI integration and more. Runs on UNIX-like platforms.
+* [8th Rank](https://github.com/Abhiraj-Tulsyan/eighth-rank) - A free, open-source chess trainer for students and teachers with lessons, puzzles, analysis explained in plain words and live classes. Runs on Windows, macOS, Linux and Android.
 
 ## Websites
 Chess online for instance.
