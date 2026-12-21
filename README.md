@@ -44,6 +44,7 @@ _Source: https://unsplash.com/photos/7SjEuEF06Zw by: Hassan Pasha (free to use)_
 * [GNU Chess](http://www.gnu.org/software/chess/) - A free software chess engine which plays a full game of chess against a human being or other computer program. The goal of GNU Chess is to serve as a basis for research. It has been used in numerous research contexts.
 * [Leela Chess Zero](https://github.com/LeelaChessZero/lc0) - A free, open-source, and neural network-based chess engine and distributed computing project.
 * [Caissa](https://github.com/Witek902/Caissa) - A strong, UCI command-line chess engine, written from scratch in C++ in development since early 2021. Optimized for regular chess, FRC (Fischer Random Chess) and DFRC (Double Fischer Random Chess).
+* [JEPAfish](https://github.com/Justin-Diamond/JEPAfish) - A UCI engine that uses JEPA to train its neural evaluator and guide alpha-beta search. Free for noncommercial use with credit.
 
 ## Chess computers
 
