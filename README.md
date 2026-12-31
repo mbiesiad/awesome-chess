@@ -135,6 +135,7 @@ Chess online for instance.
 * [Noctie.ai](https://noctie.ai) – Practice chess against a humanlike chess bot and get feedback on your play.
 * [OpeningTrainer](https://openingtrainer.com) – Train openings by playing simulated games against the Lichess database.
 * [EndgameTrainer](https://endgametrainer.com) – 6000+ high-quality theoretical endgame positions.
+* [Chess Cards](https://app.getchesscards.com/try?utm_source=github&utm_medium=social&utm_campaign=dec31_distribution) – Turns mistakes from your own Chess.com games into spaced-repetition flashcards. Free plan holds up to 10 cards; Pro is $5/month or $48/year. Chess.com only.
 
 ## National chess federations
 
